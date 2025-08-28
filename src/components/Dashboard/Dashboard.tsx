@@ -59,6 +59,9 @@ const Dashboard: React.FC = () => {
             {[
               { id: 'TXN001', user: 'user@example.com', amount: '+1,500 USDT', status: 'completed' },
               { id: 'TXN002', user: 'trader@example.com', amount: '-850 USDT', status: 'pending' },
+              { id: 'TXN003', user: 'investor@example.com', amount: '+2,100 USDT', status: 'completed' },
+              { id: 'TXN001', user: 'user@example.com', amount: '+1,500 USDT', status: 'completed' },
+              { id: 'TXN002', user: 'trader@example.com', amount: '-850 USDT', status: 'pending' },
               { id: 'TXN003', user: 'investor@example.com', amount: '+2,100 USDT', status: 'completed' }
             ].map((tx, index) => (
               <div key={index} className="flex items-center justify-between p-3 bg-gray-800/30 rounded-xl">
